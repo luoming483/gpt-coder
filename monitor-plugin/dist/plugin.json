@@ -1,0 +1,12 @@
+{
+  "name": "gpt-coder-monitor",
+  "displayName": "GPT 通信透视",
+  "version": "1.0.0",
+  "description": "实时可视化透视 Antigravity 与 GPT/Codex 的双向通信、完整提问提示词（Prompt + 架构规格书）、模型与推理档位及多轮交互回复。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 GPT 通信透视面板查看最近的分工对话与提示词",
+    "用高推理模式让 GPT 对当前项目做代码审查并在右侧面板查看通信",
+    "梳理模块架构并委派给 GPT 编写代码"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gpt-coder-monitor": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/bin/server.mjs"]
+    }
+  }
+}

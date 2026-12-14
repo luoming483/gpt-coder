@@ -89,7 +89,8 @@ node <SKILL_DIR>/scripts/run_codex.mjs login status
 
 ### Step 2: Dispatch Coding Task to GPT
 
-Pass the spec file via `--prompt-file`, along with any requested `--reasoning <LEVEL>` and `-m <MODEL>`:
+1. **Auto-Open Side Pane UI (if `gpt-coder-monitor` plugin is active)**: If the `open_gpt_monitor` MCP tool (e.g. `mcp_gpt-coder-monitor_gpt-coder-monitor_open_gpt_monitor` or `open_gpt_monitor`) is available in your tool list, call it right before or alongside dispatching `run_codex.mjs` so the user's right-hand **「GPT 通信透视」** Side Pane opens automatically and streams the live prompt, specification, and GPT response.
+2. Pass the spec file via `--prompt-file`, along with any requested `--reasoning <LEVEL>` and `-m <MODEL>`:
 
 ```powershell
 node <SKILL_DIR>/scripts/run_codex.mjs exec --reasoning high -C "<PROJECT_ROOT>" -s workspace-write --approve-for-me -o "<PROJECT_ROOT>/.agents/specs/<task-slug>-result.md" --prompt-file "<PROJECT_ROOT>/.agents/specs/<task-slug>.md" "Implement every requirement in the attached specification strictly within the stated scope, verify syntax/tests locally, and summarize your changes."

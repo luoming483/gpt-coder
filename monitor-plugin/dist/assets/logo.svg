@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="agyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F8CFF"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="gptGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <!-- Antigravity Prompt Bubble (Top-Left) -->
+  <rect x="14" y="18" width="66" height="46" rx="12" fill="url(#agyGrad)"/>
+  <polygon points="28,64 40,64 26,76" fill="#2563EB"/>
+  <rect x="26" y="31" width="42" height="6" rx="3" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="26" y="43" width="30" height="6" rx="3" fill="#FFFFFF" opacity="0.75"/>
+  <!-- GPT Response Bubble (Bottom-Right) -->
+  <rect x="48" y="56" width="66" height="46" rx="12" fill="url(#gptGrad)"/>
+  <polygon points="100,102 88,102 102,114" fill="#059669"/>
+  <rect x="60" y="69" width="42" height="6" rx="3" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="60" y="81" width="32" height="6" rx="3" fill="#FFFFFF" opacity="0.75"/>
+</svg>
